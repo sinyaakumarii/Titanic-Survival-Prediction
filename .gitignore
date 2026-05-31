@@ -1,0 +1,11 @@
+# Ignore large dataset files
+
+*.xlsx
+*.json
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
